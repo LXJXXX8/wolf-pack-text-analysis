@@ -1,0 +1,17 @@
+# 复现本项目的核心依赖（版本按本机环境为准，未固定）
+jupyter
+pandas
+numpy
+jieba
+matplotlib
+wordcloud
+scikit-learn
+snownlp
+bertopic
+sentence-transformers
+hdbscan
+umap-learn
+modelscope
+requests
+beautifulsoup4
+openpyxl

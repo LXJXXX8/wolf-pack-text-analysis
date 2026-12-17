@@ -1,0 +1,38 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Office 临时文件
+~$*
+
+# 不随仓库提供的原始文本（版权限制）
+重返狼群两部小说正文.txt
+重返·狼群 2017电影版.srt
+重返·狼群 2017电影版.txt
+视频字幕.txt
+重返狼群解说_字幕.txt
+抖音二创*.txt
+重返狼群_章节切分.csv
+重返狼群_章节切分.xlsx
+主题归属_基准文本.csv
+
+# 含原文段落/用户名的明细表与原始评论数据
+output/文档主题归属_含情感_含主题名.xlsx
+B站-评论合并.xlsx
+douban_重返狼群_*.csv
+评论抖音 二创作者：笔战风华.xlsx
+微博-关键词搜索采集博文数据重返狼群.xlsx
+微博-关键词搜索采集帖子信息-重返狼群.xlsx
+豆瓣-短评爬虫模板_*.xlsx
+
+# 已弃用的旧图（口径与最终结果不一致）
+情感得分对比.png
